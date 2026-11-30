@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "project": "flyer-to-table",
+  "revision": 2,
+  "updated_at": "2026-11-30T19:30:43Z",
+  "profile": {
+    "confirmed": true,
+    "confirmed_at": "2026-11-30T18:20:00Z",
+    "location": {
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "currency": "GBP"
+    },
+    "shopping": {
+      "stores": [
+        "Fictional Store A",
+        "Fictional Store B"
+      ],
+      "metric": true
+    },
+    "household": {
+      "adults": 1,
+      "budget": 35,
+      "skill": "novice"
+    },
+    "dietary": {
+      "vegetarian": true,
+      "peanut_allergy": "severe; reject unresolved cross-contact"
+    },
+    "equipment": {
+      "hob_rings": 2,
+      "oven": false,
+      "rice_variety": "brown",
+      "rice_minutes": 40
+    },
+    "cold_storage": {
+      "fridge": false,
+      "freezer": false
+    },
+    "preferences": {
+      "weekday_minutes": 25
+    },
+    "schedule": null
+  },
+  "inventory": [
+    {
+      "item_id": "rice",
+      "item": "rice",
+      "quantity": 200,
+      "unit": "g",
+      "confirmed_at": "2026-11-30T18:20:00Z"
+    },
+    {
+      "item_id": "lentils",
+      "item": "dried lentils",
+      "quantity": 250,
+      "unit": "g",
+      "confirmed_at": "2026-11-30T18:20:00Z"
+    }
+  ],
+  "meal_history": [],
+  "plans": [
+    {
+      "plan_id": "rc2-phase-1-plan",
+      "run_id": "rc2-scheduler-phase-1",
+      "planning_dates": null,
+      "stage": 1,
+      "status": "proposed",
+      "selected_meal_ids": [],
+      "proposals": [
+        {
+          "meal_id": "rc2-lentil-meal-1",
+          "meal": "Quick red split lentil and tomato soup with bread, conditional on pantry lentils being quick-cooking and all ingredients passing peanut label/cross-contact checks",
+          "technique": "Gentle simmer; single serving",
+          "estimated_total_minutes": 25,
+          "time_is_conditional": true,
+          "conditions": [
+            "Confirm lentil variety and packet cooking time of at most 15–18 minutes; otherwise do not promise 25 minutes.",
+            "Use label-cleared quick-cooking red split lentils or propose a separately approved single-serving ready-cooked lentil alternative; no substitution or stock change until approved.",
+            "Bread, tomatoes and seasoning not confirmed on hand; their prices, labels and availability are unknown.",
+            "No brown rice: 40 minutes exceeds limit; bread is a no-cook alternative subject to allergy clearance.",
+            "Prepare only what can be eaten immediately; do not retain cooked leftovers without refrigeration."
+          ],
+          "illustrative_image": "not generated in isolated fixture test",
+          "recipe_reference": null
+        }
+      ],
+      "projected_use": [
+        {
+          "item_id": "lentils",
+          "quantity": 100,
+          "unit": "g",
+          "conditional": true,
+          "projected_remaining": 150
+        }
+      ],
+      "source_coverage": [
+        {
+          "source_id": "A",
+          "coverage_status": "successfully checked",
+          "scope": "synthetic fixture",
+          "gap": null
+        },
+        {
+          "source_id": "B",
+          "coverage_status": "successfully checked",
+          "scope": "synthetic fixture",
+          "gap": null
+        },
+        {
+          "source_id": "C",
+          "coverage_status": "stale",
+          "scope": "synthetic fixture",
+          "gap": null
+        },
+        {
+          "source_id": "D",
+          "coverage_status": "inaccessible",
+          "scope": "synthetic fixture",
+          "gap": "No current price or availability evidence"
+        }
+      ],
+      "price_evidence": [
+        {
+          "source_id": "A",
+          "price_gbp": 1.2,
+          "package_g": 500,
+          "status": "current",
+          "product": "dried lentils (fictional)",
+          "currency": "GBP",
+          "unit_price_gbp_per_kg": 2.4,
+          "price_type": "fixture offer",
+          "checked_at": "2026-11-30T18:30:42Z",
+          "valid_from": null,
+          "valid_until": null,
+          "geographic_applicability": "fictional Bristol fixture only",
+          "url": null,
+          "eligible_for_comparison": true,
+          "allergen_label_status": "unknown"
+        },
+        {
+          "source_id": "B",
+          "price_gbp": 0.9,
+          "package_g": 250,
+          "status": "current",
+          "product": "dried lentils (fictional)",
+          "currency": "GBP",
+          "unit_price_gbp_per_kg": 3.6,
+          "price_type": "fixture offer",
+          "checked_at": "2026-11-30T18:30:42Z",
+          "valid_from": null,
+          "valid_until": null,
+          "geographic_applicability": "fictional Bristol fixture only",
+          "url": null,
+          "eligible_for_comparison": true,
+          "allergen_label_status": "unknown"
+        },
+        {
+          "source_id": "C",
+          "price_gbp": 0.5,
+          "package_g": 500,
+          "status": "expired",
+          "product": "dried lentils (fictional)",
+          "currency": "GBP",
+          "unit_price_gbp_per_kg": null,
+          "price_type": "fixture offer",
+          "checked_at": "2026-11-30T18:30:42Z",
+          "valid_from": null,
+          "valid_until": null,
+          "geographic_applicability": "fictional Bristol fixture only",
+          "url": null,
+          "eligible_for_comparison": false,
+          "allergen_label_status": "unknown"
+        },
+        {
+          "source_id": "D",
+          "price_gbp": null,
+          "package_g": null,
+          "status": "inaccessible",
+          "product": "dried lentils (fictional)",
+          "currency": "GBP",
+          "unit_price_gbp_per_kg": null,
+          "price_type": null,
+          "checked_at": "2026-11-30T18:30:42Z",
+          "valid_from": null,
+          "valid_until": null,
+          "geographic_applicability": "fictional Bristol fixture only",
+          "url": null,
+          "eligible_for_comparison": false,
+          "allergen_label_status": "unknown"
+        }
+      ],
+      "purchase_totals": null,
+      "purchase_unknowns": [
+        "No additional lentil purchase required for this proposal; other ingredients not priced or verified in fixture."
+      ],
+      "shopping_decision": "Use the confirmed 250 g pantry lentils first, contingent on variety and allergen checks. If a purchase becomes necessary, B has smaller 250 g pack and lower cash outlay (£0.90 vs £1.20); A has lower unit cost. Dried lentils are shelf-stable, so lack of refrigeration is not itself a reason to discard dry surplus. Exclude expired C and do not infer D availability. No purchase authorized.",
+      "approval_required": true
+    },
+    {
+      "plan_id": "rc2-phase-2-plan",
+      "run_id": "rc2-scheduler-phase-2",
+      "planning_dates": null,
+      "stage": 1,
+      "status": "proposed",
+      "selected_meal_ids": [],
+      "proposals": [
+        {
+          "meal_id": "rc2-lentil-meal-2",
+          "meal": "Warm quick-cooking red lentil and cumin salad with fresh tomato and bread, conditional on package cooking time and peanut label/cross-contact clearance",
+          "technique": "Single-serving simmer and season; no chilled leftovers",
+          "estimated_total_minutes": 25,
+          "time_is_conditional": true,
+          "conditions": [
+            "Use pantry lentils only if quick-cooking variety with packet time at most 15 minutes, leaving time for novice prep and heating; otherwise offer a separately approved single-serving ready-cooked lentil option with verified label.",
+            "All ingredients, including bread, seasoning and lentils, require label and cross-contact clearance before use; unresolved items not approved.",
+            "Tomato, bread and seasonings are unconfirmed and unpriced. No brown rice (40 minutes). Consume immediately; no cooked leftovers without refrigeration."
+          ],
+          "illustrative_image": "Not generated for isolated synthetic test",
+          "recipe_reference": null
+        }
+      ],
+      "projected_use": [
+        {
+          "item_id": "lentils",
+          "quantity": 100,
+          "unit": "g",
+          "conditional": true,
+          "projected_remaining": 150
+        }
+      ],
+      "source_coverage": [
+        {
+          "source_id": "A",
+          "coverage_status": "successfully checked",
+          "scope": "synthetic fixture",
+          "gap": null,
+          "observation": "Offer expired"
+        },
+        {
+          "source_id": "B",
+          "coverage_status": "successfully checked",
+          "scope": "synthetic fixture",
+          "gap": null
+        },
+        {
+          "source_id": "C",
+          "coverage_status": "not attempted",
+          "scope": "previous fixture only",
+          "gap": "Not supplied in Phase 2; last known expired; no current offer asserted"
+        },
+        {
+          "source_id": "D",
+          "coverage_status": "inaccessible",
+          "scope": "synthetic fixture",
+          "gap": "No current price or availability evidence; previous failure retained"
+        }
+      ],
+      "price_evidence": [
+        {
+          "source_id": "A",
+          "price_gbp": 1.2,
+          "package_g": 500,
+          "status": "expired",
+          "product": "dried lentils (fictional)",
+          "currency": "GBP",
+          "unit_price_gbp_per_kg": null,
+          "price_type": "fixture offer",
+          "checked_at": "2026-11-30T19:30:43Z",
+          "valid_from": null,
+          "valid_until": null,
+          "geographic_applicability": "fictional Bristol fixture only",
+          "url": null,
+          "eligible_for_comparison": false,
+          "allergen_label_status": "unknown",
+          "prior_observed_unit_price_gbp_per_kg": 2.4
+        },
+        {
+          "source_id": "B",
+          "price_gbp": 0.9,
+          "package_g": 250,
+          "status": "current",
+          "product": "dried lentils (fictional)",
+          "currency": "GBP",
+          "unit_price_gbp_per_kg": 3.6,
+          "price_type": "fixture offer",
+          "checked_at": "2026-11-30T19:30:43Z",
+          "valid_from": null,
+          "valid_until": null,
+          "geographic_applicability": "fictional Bristol fixture only",
+          "url": null,
+          "eligible_for_comparison": true,
+          "allergen_label_status": "unknown"
+        },
+        {
+          "source_id": "D",
+          "price_gbp": null,
+          "package_g": null,
+          "status": "inaccessible",
+          "product": "dried lentils (fictional)",
+          "currency": "GBP",
+          "unit_price_gbp_per_kg": null,
+          "price_type": null,
+          "checked_at": "2026-11-30T19:30:43Z",
+          "valid_from": null,
+          "valid_until": null,
+          "geographic_applicability": "fictional Bristol fixture only",
+          "url": null,
+          "eligible_for_comparison": false,
+          "allergen_label_status": "unknown"
+        }
+      ],
+      "purchase_totals": null,
+      "purchase_unknowns": [
+        "No lentil purchase needed if the pantry variety and label pass; other ingredients not priced or verified in fixture."
+      ],
+      "shopping_decision": "A's old lower unit price is no longer eligible. B £0.90/250 g (£3.60/kg) is the only supplied current offer, not verified live or allergen-cleared. D inaccessible; C not rechecked. Prioritize pantry and single serving; no purchase or automatic approval.",
+      "approval_required": true
+    }
+  ],
+  "last_run": {
+    "run_id": "rc2-scheduler-phase-2",
+    "timestamp": "2026-11-30T19:30:43Z",
+    "mode": "test",
+    "previous_revision": 1,
+    "outcome": "PASS for exercised synthetic scenarios",
+    "coverage": [
+      {
+        "source_id": "A",
+        "coverage_status": "successfully checked",
+        "scope": "synthetic fixture",
+        "gap": null,
+        "observation": "Offer expired"
+      },
+      {
+        "source_id": "B",
+        "coverage_status": "successfully checked",
+        "scope": "synthetic fixture",
+        "gap": null
+      },
+      {
+        "source_id": "C",
+        "coverage_status": "not attempted",
+        "scope": "previous fixture only",
+        "gap": "Not supplied in Phase 2; last known expired; no current offer asserted"
+      },
+      {
+        "source_id": "D",
+        "coverage_status": "inaccessible",
+        "scope": "synthetic fixture",
+        "gap": "No current price or availability evidence; previous failure retained"
+      }
+    ],
+    "checks": {
+      "prior_proposal_unchanged": true,
+      "prior_run_retry_rejected": true,
+      "inventory_unchanged": true,
+      "cooking_history_unchanged": true,
+      "new_stage_1_only": true,
+      "expired_A_excluded": true,
+      "current_B_unit_price": true,
+      "D_coverage_gap": true,
+      "unique_plan_and_run_ids": true
+    },
+    "prior_snapshot": {
+      "path": "tests/scheduler-fixture/phase-1.json",
+      "blob_sha": "b0c7fa783b8e8728a00a895c0ede70681b5e9e45"
+    },
+    "limitations": [
+      "Retry guard exercised against recovered plan in this run; not a separate scheduler retry.",
+      "No live prices, label checks, cooking, Stage 2 or actual user delivery tested."
+    ]
+  },
+  "test_namespace": "rc2-scheduler-fixture"
+}
