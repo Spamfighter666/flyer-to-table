@@ -1,6 +1,6 @@
 # Meal Planner Profile
 
-**Template version:** 1.2.0-rc.2
+**Template version:** 1.2.0
 
 > Keep the completed version private. Confirm or update dated inventory before relying on it.
 

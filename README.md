@@ -2,8 +2,8 @@
 
 A sale-aware meal planner that turns local grocery specials and existing inventory into approved meals, technique-focused recipes and practical shopping lists.
 
-**Version:** 1.2.0-rc.2 (public release candidate, 2026-11-30)  
-**Status:** Documentation and prompt package; independent RC.1 core workflow demonstrated; RC.2 regression and automated persistence pending.
+**Version:** 1.2.0 (stable prompt package, 2026-11-30)  
+**Status:** Core workflow demonstrated in independent RC.1 testing; RC.2 synthetic scheduled persistence and replay demonstrated on one supported platform. See the [release-readiness report](tests/release-readiness-2026-11-30.md) for scope and limitations.
 
 ## Quick start
 
@@ -21,7 +21,7 @@ Read [SKILL.md](SKILL.md), use the blank files in `templates/`, and follow [setu
 
 ## Private state and testing
 
-See [private-state guide](docs/private-state.md), [blank JSON state](templates/private-state.json), [RC.2 regression matrix](tests/regression-rc2.md), and [independent test protocol](tests/independent-acceptance.md). Prior RC.1 test logs document actual earlier results, not RC.2 acceptance. No automatic state or scheduler guarantee is implied.
+See [private-state guide](docs/private-state.md), [blank JSON state](templates/private-state.json), [RC.2 regression matrix](tests/regression-rc2.md), and [independent test protocol](tests/independent-acceptance.md). Historical test logs remain unchanged. The synthetic scheduler fixtures are test data only, not a live user's private state. The release-readiness report distinguishes independent trials, scheduled evidence and same-session reference checks. No automatic state or scheduler guarantee is implied.
 
 ## License and contributions
 
