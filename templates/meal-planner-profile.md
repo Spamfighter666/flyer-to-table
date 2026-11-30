@@ -1,6 +1,6 @@
 # Meal Planner Profile
 
-**Template version:** 1.2.0-rc.1
+**Template version:** 1.2.0-rc.2
 
 > Keep the completed version private. Confirm or update dated inventory before relying on it.
 
@@ -104,3 +104,10 @@ Only meals explicitly confirmed as cooked belong in this table.
 ## 10. Open questions and uncertain photo identifications
 
 -
+
+## Equipment and storage confirmation
+
+- Refrigerator available / freezer available:
+- Pan capacity and lid availability:
+- Rice/grain variety and cooking time:
+- Authorized private state destination (optional; no secrets):

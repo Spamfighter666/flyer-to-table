@@ -1,3 +1,5 @@
 # Weekly meal selection task
 
 Follow `SKILL.md` and the user's confirmed private profile. Read current pantry and cooking history if accessible; flag missing or stale state. Check local grocery flyers and current prices, documenting coverage. Deliver Stage 1 only: concise, complete meal proposals with sale references, technique, time, and illustrative plate concept if supported. Stop for user selection. Do not produce full recipes, modify lists, or purchase anything. If no confirmed profile is available, ask for onboarding instead of inventing one. Schedule only after the user selects their days, local time and timezone.
+
+RC.2: Before any run, load and validate the authorized private state per `docs/private-state.md`. Record run ID and coverage. Write only authorized state; verify new revision and retain prior snapshot. If missing, invalid, unavailable, or a conflicting revision is detected, stop historical comparisons and request recovery or start a clearly labeled baseline only as appropriate. Do not claim delivery or saved state without confirmation. No real external actions beyond authorized research and state update.

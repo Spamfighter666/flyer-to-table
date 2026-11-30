@@ -2,8 +2,8 @@
 
 A sale-aware meal planner that turns local grocery specials and existing inventory into approved meals, technique-focused recipes and practical shopping lists.
 
-**Version:** 1.2.0-rc.1 (public release candidate, 2026-11-30)  
-**Status:** Documentation and prompt package; live platform validation pending.
+**Version:** 1.2.0-rc.2 (public release candidate, 2026-11-30)  
+**Status:** Documentation and prompt package; independent RC.1 core workflow demonstrated; RC.2 regression and automated persistence pending.
 
 ## Quick start
 
@@ -18,6 +18,10 @@ Read [SKILL.md](SKILL.md), use the blank files in `templates/`, and follow [setu
 - `tests/acceptance.md`: acceptance scenarios, not executed test results
 - `docs/setup.md`: platform-neutral setup and limitations
 - `CHANGELOG.md` and `VERSION`: version tracking
+
+## Private state and testing
+
+See [private-state guide](docs/private-state.md), [blank JSON state](templates/private-state.json), [RC.2 regression matrix](tests/regression-rc2.md), and [independent test protocol](tests/independent-acceptance.md). Prior RC.1 test logs document actual earlier results, not RC.2 acceptance. No automatic state or scheduler guarantee is implied.
 
 ## License and contributions
 

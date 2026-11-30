@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "project": "flyer-to-table",
+  "revision": 0,
+  "updated_at": null,
+  "profile": {
+    "confirmed": false,
+    "confirmed_at": null,
+    "location": null,
+    "shopping": {},
+    "household": {},
+    "dietary": {},
+    "equipment": {},
+    "cold_storage": {
+      "fridge": null,
+      "freezer": null
+    },
+    "preferences": {},
+    "schedule": null
+  },
+  "inventory": [],
+  "meal_history": [],
+  "plans": [],
+  "last_run": null
+}
