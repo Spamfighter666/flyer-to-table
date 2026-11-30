@@ -1,0 +1,3 @@
+# Weekly meal selection task
+
+Follow `SKILL.md` and the user's confirmed private profile. Read current pantry and cooking history if accessible; flag missing or stale state. Check local grocery flyers and current prices, documenting coverage. Deliver Stage 1 only: concise, complete meal proposals with sale references, technique, time, and illustrative plate concept if supported. Stop for user selection. Do not produce full recipes, modify lists, or purchase anything. If no confirmed profile is available, ask for onboarding instead of inventing one. Schedule only after the user selects their days, local time and timezone.

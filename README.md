@@ -1,2 +1,24 @@
-# flyer-to-table
-An AI-powered meal planning and grocery shopping assistant that transforms local supermarket flyers into personalized menus, technique-focused recipes, cooking timelines and store-specific shopping lists. Accounts for household preferences, dietary restrictions, pantry inventory, cooking skills and budget to reduce food waste and maximize savings.
+# Flyer-to-Table Meal Planner
+
+A sale-aware meal planner that turns local grocery specials and existing inventory into approved meals, technique-focused recipes and practical shopping lists.
+
+**Version:** 1.2.0-rc.1 (public release candidate, 2026-11-30)  
+**Status:** Documentation and prompt package; live platform validation pending.
+
+## Quick start
+
+Read [SKILL.md](SKILL.md), use the blank files in `templates/`, and follow [setup](docs/setup.md). Begin a new AI conversation with the skill instructions and ask it to onboard you. Once configured, use the scheduled-task prompt if your assistant supports scheduling. Keep your personal profile and monitoring history outside the public repository.
+
+## Contents
+
+- `SKILL.md`: canonical workflow instructions
+- `prompts/scheduled-task.md`: generic recurring-run instructions
+- `templates/`: blank private-state templates
+- `examples/`: fictional sample configuration
+- `tests/acceptance.md`: acceptance scenarios, not executed test results
+- `docs/setup.md`: platform-neutral setup and limitations
+- `CHANGELOG.md` and `VERSION`: version tracking
+
+## License and contributions
+
+Distributed under the [MIT License](LICENSE). Retain the copyright and permission notice as required by the license. Contributions should use synthetic examples and must not include personal data, credentials or copied proprietary material.
